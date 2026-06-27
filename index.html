@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow glow1"></div>
+  <div class="background-glow glow2"></div>
+
+  <div class="app">
+    <header>
+      <h1>TASKFLOW</h1>
+      <p>Organize your future beautifully.</p>
+    </header>
+
+    <section class="input-section">
+      <input id="taskInput" type="text" placeholder="Enter a new task..." />
+      <button id="addBtn">Add Task</button>
+    </section>
+
+    <section class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="completed">Completed</button>
+    </section>
+
+    <section class="progress-section">
+      <div class="stats">
+        <div>Total: <span id="totalTasks">0</span></div>
+        <div>Completed: <span id="completedTasks">0</span></div>
+        <div><span id="percentage">0</span>% Done</div>
+      </div>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+    </section>
+
+    <section id="taskList" class="task-list"></section>
+
+    <div id="emptyState" class="empty-state">
+      <h3>No tasks yet ✨</h3>
+      <p>Start building your future.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
